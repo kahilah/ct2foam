@@ -18,19 +18,20 @@ classifiers = [
     "Operating System :: OS Independent",
 ]
 dependencies = [
+    "cantera>=2.5.1",
     "cvxopt>=1.2.0",
     "numpy>=1.20",
     "scipy>=1.5.2",
     "matplotlib>=3.3",
 ]
 
+[project.urls]
+Homepage = "https://github.com/kahilah/ct2foam"
+Repository = "https://github.com/kahilah/ct2foam"
+Issues = "https://github.com/kahilah/ct2foam/issues"
+
 [project.scripts]
 ct2foam = "ct2foam.ct2foam:main"
-
-[dependency-groups]
-dev = [
-    "cantera>=2.5.1",
-]
 
 [tool.setuptools]
 packages = ["ct2foam", "ct2foam.tests"]

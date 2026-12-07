@@ -151,15 +151,9 @@ class Foo:
 | cvxopt | ≥ 1.2.0 | constrained QP for NASA7 fitting |
 | matplotlib | ≥ 3.3 | fit quality plots |
 
-Cantera is **not** in `install_requires` — install it separately via conda:
-
-```bash
-conda install -c cantera cantera
-```
-
 ## Notes
 
 - GPLv3 licensed; `lsqlin.py` is MIT (compatible) — see `LICENSE` for attribution
-- `typing.Self` requires Python 3.11+; do not lower `python_requires` in `setup.py`
+- `typing.Self` requires Python 3.11+; do not lower `requires-python` in `pyproject.toml`
 - The `openfoam_reference/` C++ code targets **OF-dev** API (`Cp()`/`Cv()` not `cp()`/`cv()`)
 

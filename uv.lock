@@ -132,6 +132,7 @@ name = "ct2foam"
 version = "2.0.0"
 source = { editable = "." }
 dependencies = [
+    { name = "cantera" },
     { name = "cvxopt" },
     { name = "matplotlib" },
     { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
@@ -140,21 +141,14 @@ dependencies = [
     { name = "scipy", version = "1.18.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
 ]
 
-[package.dev-dependencies]
-dev = [
-    { name = "cantera" },
-]
-
 [package.metadata]
 requires-dist = [
+    { name = "cantera", specifier = ">=2.5.1" },
     { name = "cvxopt", specifier = ">=1.2.0" },
     { name = "matplotlib", specifier = ">=3.3" },
     { name = "numpy", specifier = ">=1.20" },
     { name = "scipy", specifier = ">=1.5.2" },
 ]
-
-[package.metadata.requires-dev]
-dev = [{ name = "cantera", specifier = ">=2.5.1" }]
 
 [[package]]
 name = "cvxopt"
